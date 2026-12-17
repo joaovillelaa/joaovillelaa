@@ -53,9 +53,3 @@
 | [Projeto Integrador 2](https://github.com/LuisTravaglini/PI-II-TIME-22) | Projeto de desenvolvimento de um sistema para uma empresa usando |Web, Node.js, Express, JavaScript|
 ---
 
-### 📊 Estatísticas
-
-<p>
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=transparent&hide_border=true&locale=pt-br" alt="Estatísticas do GitHub">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=transparent&hide_border=true&locale=pt-br" alt="Linguagens mais usadas">
-</p>
