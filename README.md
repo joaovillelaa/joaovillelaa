@@ -49,8 +49,8 @@
 |---|---|---|
 | [Musicoteca API](https://github.com/joaovillela08/musicoteca-api) | API REST de catálogo de músicas com CRUD completo | Node.js, Express |
 | [Minicampeonato](https://github.com/joaovillela08/minicampeonato-c) | Simulador de campeonato de futebol com alocação dinâmica | C |
-| [Projeto Integrador 1](https://github.com/joaovillela08/ES-PI1-2026-T2-GP4) | Projeto de simulação de urna usando python e MYSql
-| [Projeto Integrador 2] (https://github.com/LuisTravaglini/PI-II-TIME-22) | Projeto de desenvolvimento de um sistema para uma empresa usando Web, Node.js, Express |, JavaScript
+| [Projeto Integrador 1](https://github.com/joaovillela08/ES-PI1-2026-T2-GP4) | Projeto de simulação de urna usando | Python e MYSql |
+| [Projeto Integrador 2](https://github.com/LuisTravaglini/PI-II-TIME-22) | Projeto de desenvolvimento de um sistema para uma empresa usando |Web, Node.js, Express, JavaScript|
 ---
 
 ### 📊 Estatísticas
