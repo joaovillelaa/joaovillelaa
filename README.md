@@ -6,10 +6,10 @@
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/SEU_LINKEDIN">
+  <a href="https://www.linkedin.com/in/joão-villela-7635a0408/">
     <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="mailto:SEU_EMAIL">
+  <a href="mailto:joao.villela2008@gmail.com">
     <img src="https://img.shields.io/badge/E--mail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="E-mail">
   </a>
 </p>
@@ -47,11 +47,10 @@
 
 | Projeto | Descrição | Tecnologias |
 |---|---|---|
-| [Musicoteca API](https://github.com/SEU_USUARIO/musicoteca-api) | API REST de catálogo de músicas com CRUD completo | Node.js, Express |
-| [Minicampeonato](https://github.com/SEU_USUARIO/minicampeonato-c) | Simulador de campeonato de futebol com alocação dinâmica | C |
-| [Busca CEP](https://github.com/SEU_USUARIO/busca-cep) | Cadastro de endereço com preenchimento automático via ViaCEP | HTML, CSS, JavaScript |
-| [Currículo Web](https://github.com/SEU_USUARIO/curriculo-web) | Meu currículo como página web | HTML, CSS |
-
+| [Musicoteca API](https://github.com/joaovillela08/musicoteca-api) | API REST de catálogo de músicas com CRUD completo | Node.js, Express |
+| [Minicampeonato](https://github.com/joaovillela08/minicampeonato-c) | Simulador de campeonato de futebol com alocação dinâmica | C |
+| [Projeto Integrador 1](https://github.com/joaovillela08/ES-PI1-2026-T2-GP4) | Projeto de simulação de urna usando python e MYSql
+| [Projeto Integrador 2] (https://github.com/LuisTravaglini/PI-II-TIME-22) | Projeto de desenvolvimento de um sistema para uma empresa usando Web, Node.js, Express |, JavaScript
 ---
 
 ### 📊 Estatísticas
